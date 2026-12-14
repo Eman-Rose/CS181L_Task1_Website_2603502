@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Developer | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Alex Mercer</h1>
+      <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙 Dark Mode</button>
+    </nav>
+    <div class="hero">
+      <h2>Computer Science Student & Aspiring Web Developer</h2>
+      <p>Building clean, functional, and user-focused web applications.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h3>About Me</h3>
+      <p>
+        I am currently enrolled in CS 181L, learning modern web development,
+        version control with Git, and cloud deployment workflows. I enjoy
+        solving algorithmic problems and creating responsive interfaces.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h3>Featured Projects</h3>
+      <div class="project-card">
+        <h4>Cyber Security Club Portal</h4>
+        <p>A static awareness site deployed using GitHub Pages.</p>
+      </div>
+      <div class="project-card">
+        <h4>CLI Task Manager</h4>
+        <p>A lightweight Python application for tracking daily assignments.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact Me</h3>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="form-status" class="status-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Eman Naeem </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
