@@ -15,4 +15,4 @@ A responsive personal portfolio website built with HTML, CSS, and JavaScript, ve
 
 ## Live Demo
 Once deployed, the site is accessible via GitHub Pages at:
-`https://<your-github-username>.github.io/<repository-name>/`
+`https://<Eman-Rose>.github.io/<CS181L_Task1_Website_2603502>/`
